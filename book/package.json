@@ -20,6 +20,6 @@
   },
   "homepage": "https://github.com/yamat47/97-things-every-programmer-should-know#readme",
   "devDependencies": {
-    "honkit": "^6.2.2"
+    "honkit": "^8.1.0"
   }
 }
