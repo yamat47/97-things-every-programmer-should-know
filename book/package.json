@@ -21,5 +21,8 @@
   "homepage": "https://github.com/yamat47/97-things-every-programmer-should-know#readme",
   "devDependencies": {
     "honkit": "^8.1.0"
+  },
+  "overrides": {
+    "css-what": "^8.1.0"
   }
 }
