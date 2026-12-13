@@ -1,6 +1,7 @@
 .bookignore
 .dockerignore
 .node-version
+.npmrc
 Dockerfile
 package.json
 package-lock.json
