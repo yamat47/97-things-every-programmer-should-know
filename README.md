@@ -8,6 +8,8 @@
 - `book/scripts/import-wikisource.mjs` — 日本語版ウィキソースから本文を取り込むスクリプト
 - `compose.yaml` — 開発用コンテナの定義
 - `.github/workflows/deploy.yml` — GitHub Pages へのデプロイ
+- `.claude/skills/` — [yamat47/github-toolkit](https://github.com/yamat47/github-toolkit) から入れたスキル。ここでは編集しない
+- `.github/workflows/update-skills.yml` — スキルの更新を毎月プルリクエストにする
 
 ## 開発
 
